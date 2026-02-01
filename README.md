@@ -1,0 +1,2 @@
+# Design-and-Implementation-of-a-Matrimonial-Biodata-Form-Using-HTML-and-CSS
+This project presents the design and implementation of a Matrimonial Biodata Form using HTML and CSS. The form collects personal, educational, family, and contact information in a structured layout. CSS is used to style and organize the form professionally, ensuring clarity, proper alignment, and a user-friendly interface.
